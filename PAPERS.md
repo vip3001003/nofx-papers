@@ -3940,3 +3940,45 @@
 | 2026-11-25 | info_theory | 0 | Exponential Analysis for Trace-Distance Errors in Quantum Information Theory | [link](https://arxiv.org/abs/2611.34468) |
 | 2026-11-24 | complexity | 0 | Identifying Renormalization Group Interfaces of Massless WZW Flows $\widehat{\mathfrak{su}}(2)_k \to \widehat{\mathfrak{su}}(2)_1$ | [link](https://arxiv.org/abs/2611.33354) |
 | 2026-11-24 | network | 0 | How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks | [link](https://arxiv.org/abs/2611.33413) |
+| 2026-11-27 | complexity | 5 | Collective Criticality through Adaptive Investor-Market Feedback | [link](https://arxiv.org/abs/2611.37279) |
+| 2026-11-27 | complexity | 3 | Thermodynamic inference from excursions into hidden states: theory and quantum-dot experiment | [link](https://arxiv.org/abs/2611.37763) |
+| 2026-11-27 | complexity | 3 | Transport coefficients from equilibrium thermodynamics: a unified formulation tested on the Lennard-Jones fluid | [link](https://arxiv.org/abs/2611.37606) |
+| 2026-11-26 | complexity | 3 | Fractionalized XY$^*$ criticality in bilayers with opposite magnetic flux | [link](https://arxiv.org/abs/2611.36504) |
+| 2026-11-26 | complexity | 3 | Non-compact continuum limit of a $\mathbb{Z}_2$-staggered integrable spin-1 chain: $\ceff=3$ and a black-hole spectrum at frozen level | [link](https://arxiv.org/abs/2611.36439) |
+| 2026-11-27 | complexity | 2 | Mutual information in fluctuating hydrodynamics: Role of nonequilibrium long-range correlations | [link](https://arxiv.org/abs/2611.37904) |
+| 2026-11-27 | complexity | 2 | Stationary superfluid wakes above the critical velocity | [link](https://arxiv.org/abs/2611.37747) |
+| 2026-11-27 | complexity | 2 | Single-Cone Chiral Ising Universality from Quantum Monte Carlo on the Sphere | [link](https://arxiv.org/abs/2611.37075) |
+| 2026-11-27 | complexity | 2 | Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions | [link](https://arxiv.org/abs/2611.36794) |
+| 2026-11-27 | bio_inspired | 2 | Constraint-Relaxation Trade-offs as a By-Product of Evolutionary Black-Box Optimization | [link](https://arxiv.org/abs/2611.37381) |
+| 2026-11-27 | bio_inspired | 2 | Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation and Heuristic Initialization | [link](https://arxiv.org/abs/2611.37360) |
+| 2026-11-27 | complexity | 1 | Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime | [link](https://arxiv.org/abs/2611.37575) |
+| 2026-11-27 | complexity | 1 | Nonlinear Breathing and Caustic Collapse in Quenched Long-Range Interacting Gases | [link](https://arxiv.org/abs/2611.37516) |
+| 2026-11-27 | complexity | 1 | Data-driven assessment of spectral modes in restricted Boltzmann machines for magnetization reconstruction | [link](https://arxiv.org/abs/2611.37433) |
+| 2026-11-27 | complexity | 1 | Local and global susceptibility equality out of equilibrium for entropic and kinetic perturbations | [link](https://arxiv.org/abs/2611.37228) |
+| 2026-11-27 | complexity | 1 | Scrambling Mpemba Effect | [link](https://arxiv.org/abs/2611.37135) |
+| 2026-11-27 | network | 1 | Ordering links in bicycle network plans | [link](https://arxiv.org/abs/2611.37605) |
+| 2026-11-27 | info_theory | 1 | A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning | [link](https://arxiv.org/abs/2611.37018) |
+| 2026-11-26 | complexity | 1 | Unsupervised autoencoder resolves crystal like order and structure dynamics correlations in Kob Andersen mixtures across compositions | [link](https://arxiv.org/abs/2611.36416) |
+| 2026-11-26 | complexity | 1 | EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows | [link](https://arxiv.org/abs/2611.35996) |
+| 2026-11-26 | complexity | 1 | Solution-Space Geometry of Logarithmic-Width $K$-SAT and Self-Referential Hardness | [link](https://arxiv.org/abs/2611.35985) |
+| 2026-11-26 | network | 1 | Spatial constraints and multi-peak epidemic dynamics in random geometric metapopulation networks | [link](https://arxiv.org/abs/2611.36736) |
+| 2026-11-26 | network | 1 | Technological progress and innovation cascades in Watts-Strogatz networks | [link](https://arxiv.org/abs/2611.36537) |
+| 2026-11-26 | network | 1 | Low Dimensional Exact Edge-Based Compartmental Modeling for Simple Contagions | [link](https://arxiv.org/abs/2611.35613) |
+| 2026-11-27 | complexity | 0 | Modular linear-optics collision model for quantum readout | [link](https://arxiv.org/abs/2611.37862) |
+| 2026-11-27 | complexity | 0 | Cyclotomic Resonances and Generic Non-D-finiteness of the Three-Dimensional Ising Model | [link](https://arxiv.org/abs/2611.37518) |
+| 2026-11-27 | complexity | 0 | Edge resonances and random-matrix saturation of global-symmetry violation in a chaotic many-body system | [link](https://arxiv.org/abs/2611.37488) |
+| 2026-11-27 | complexity | 0 | Non-Optimality of Fermionic Gaussian Entanglement of Formation | [link](https://arxiv.org/abs/2611.37222) |
+| 2026-11-27 | complexity | 0 | Multiplicative noise without the interpretation dilemma: spatially correlated diffusion and diffusion in viscosity landscapes | [link](https://arxiv.org/abs/2611.37196) |
+| 2026-11-27 | complexity | 0 | Exponentially many protected zero modes and spectral universality in Floquet many-body systems | [link](https://arxiv.org/abs/2611.37172) |
+| 2026-11-27 | complexity | 0 | Boundary-controlled algebraic vorticity order in Shakti artificial spin ice | [link](https://arxiv.org/abs/2611.36877) |
+| 2026-11-27 | complexity | 0 | Ultraviolet regularization of singular switching optima in an Ising--Kuramoto model | [link](https://arxiv.org/abs/2611.36818) |
+| 2026-11-27 | info_theory | 0 | Sharp moment-entropy and Stam inequalities for Φ-entropies, with applications to the Tsallis, Kaniadakis and general group entropies | [link](https://arxiv.org/abs/2611.37183) |
+| 2026-11-27 | bio_inspired | 0 | Evolutionary Adversarial Dataset Generation Uncovers Issues in XGBoost | [link](https://arxiv.org/abs/2611.37240) |
+| 2026-11-26 | complexity | 0 | On massless RSOS flows | [link](https://arxiv.org/abs/2611.36625) |
+| 2026-11-26 | complexity | 0 | Quasiparticle Theory of Nonlocal Magic in Monitored Fermionic Gaussian Systems | [link](https://arxiv.org/abs/2611.36581) |
+| 2026-11-26 | complexity | 0 | Bayesian reconstruction of quantum free energies from path-integral molecular dynamics | [link](https://arxiv.org/abs/2611.36489) |
+| 2026-11-26 | complexity | 0 | Efficient local counterdiabatic driving | [link](https://arxiv.org/abs/2611.36406) |
+| 2026-11-26 | complexity | 0 | Exact solution of the forward-scattering approximation for the PXP model | [link](https://arxiv.org/abs/2611.36263) |
+| 2026-11-26 | info_theory | 0 | Lower Bounds on Deletion Channel Capacity in the High-Deletion Regime via Channel Composition | [link](https://arxiv.org/abs/2611.36585) |
+| 2026-11-26 | info_theory | 0 | A sharp comparison of subentropy and linear-entropy gaps | [link](https://arxiv.org/abs/2611.35714) |
+| 2026-11-26 | bio_inspired | 0 | EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics | [link](https://arxiv.org/abs/2611.35655) |
