@@ -3982,3 +3982,51 @@
 | 2026-11-26 | info_theory | 0 | Lower Bounds on Deletion Channel Capacity in the High-Deletion Regime via Channel Composition | [link](https://arxiv.org/abs/2611.36585) |
 | 2026-11-26 | info_theory | 0 | A sharp comparison of subentropy and linear-entropy gaps | [link](https://arxiv.org/abs/2611.35714) |
 | 2026-11-26 | bio_inspired | 0 | EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics | [link](https://arxiv.org/abs/2611.35655) |
+| 2026-11-30 | bio_inspired | 5 | Multi-Objective Multi-Agent Path Finding Based on Two-Stage Evolutionary Algorithms | [link](https://arxiv.org/abs/2611.40491) |
+| 2026-11-28 | regime | 5 | Model Order Selection for Overparameterized Hidden Markov Models | [link](https://arxiv.org/abs/2611.38469) |
+| 2026-11-30 | network | 4 | Cooperation and frustration in the co-propagation of conflicting rumors on networks | [link](https://arxiv.org/abs/2611.41305) |
+| 2026-11-30 | bio_inspired | 4 | Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models | [link](https://arxiv.org/abs/2611.40474) |
+| 2026-11-30 | complexity | 3 | Relativistic Corrections to the Thermodynamic Properties of a Bose-Einstein Gas | [link](https://arxiv.org/abs/2611.41088) |
+| 2026-11-30 | bio_inspired | 3 | Stochastic Evolutionary Stability under Random Payoffs: Beyond First-Order Invasion Tests | [link](https://arxiv.org/abs/2611.41637) |
+| 2026-11-30 | complexity | 2 | Locating the four-state Potts point of the frustrated J1-J2 Ising model with Klein-bottle partition functions | [link](https://arxiv.org/abs/2611.41082) |
+| 2026-11-30 | bio_inspired | 2 | Cost-aware Stopping and Benchmarking for Evolutionary Optimization | [link](https://arxiv.org/abs/2611.41849) |
+| 2026-11-29 | regime | 2 | FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification | [link](https://arxiv.org/abs/2611.39172) |
+| 2026-11-30 | complexity | 1 | Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics | [link](https://arxiv.org/abs/2611.41900) |
+| 2026-11-30 | complexity | 1 | Discrete event-chain Monte Carlo algorithm | [link](https://arxiv.org/abs/2611.41876) |
+| 2026-11-30 | complexity | 1 | What is non-hyperbolicity, that we should be mindful of it? Noise as a constituent of chaos | [link](https://arxiv.org/abs/2611.41743) |
+| 2026-11-30 | complexity | 1 | Solitons and vortices in non-equilibrium photon condensates | [link](https://arxiv.org/abs/2611.41511) |
+| 2026-11-30 | complexity | 1 | Highly accurate first-principles models of molecular interactions | [link](https://arxiv.org/abs/2611.41399) |
+| 2026-11-30 | complexity | 1 | Onset of Ferromagnetic Order in Ising Chains | [link](https://arxiv.org/abs/2611.41391) |
+| 2026-11-30 | complexity | 1 | Phase behavior of two-dimensional star-polymer solutions with tunable attraction | [link](https://arxiv.org/abs/2611.41175) |
+| 2026-11-30 | complexity | 1 | Non-Hermitian Random Matrices: Study of Beta-Ensembles and Symmetry Classes | [link](https://arxiv.org/abs/2611.40872) |
+| 2026-11-30 | complexity | 1 | Below 3/4: the critical connectivity of Kuramoto networks is at most 0.717 | [link](https://arxiv.org/abs/2611.40684) |
+| 2026-11-29 | complexity | 1 | Optimal Scaling Construction of Arbitrary-Size Fractal Point Sets | [link](https://arxiv.org/abs/2611.40108) |
+| 2026-11-30 | complexity | 0 | Event Order as a Resource for Time Estimation in Experimental Non-Markovian Dynamics | [link](https://arxiv.org/abs/2611.41898) |
+| 2026-11-30 | complexity | 0 | Persistence of a first-class particle in the two-species PushASEP | [link](https://arxiv.org/abs/2611.41824) |
+| 2026-11-30 | complexity | 0 | Piezoelectric energy harvesting from ambient vibrations | [link](https://arxiv.org/abs/2611.41802) |
+| 2026-11-30 | complexity | 0 | Thermodynamic work in the quantum regime | [link](https://arxiv.org/abs/2611.41705) |
+| 2026-11-30 | complexity | 0 | Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks | [link](https://arxiv.org/abs/2611.41630) |
+| 2026-11-30 | complexity | 0 | Uncovering nonlinear dynamics hidden by correlated noise | [link](https://arxiv.org/abs/2611.41547) |
+| 2026-11-30 | complexity | 0 | Optimal Scaling of Thermodynamic Uncertainty in Fermion Chains | [link](https://arxiv.org/abs/2611.41531) |
+| 2026-11-30 | complexity | 0 | Shear No-Go Theorem and Poiseuille Focusing of Chiral Active Particles | [link](https://arxiv.org/abs/2611.41441) |
+| 2026-11-30 | complexity | 0 | Flow localization and rarefied gas flow in hierarchical porous aerogels | [link](https://arxiv.org/abs/2611.41385) |
+| 2026-11-30 | complexity | 0 | Clausius Second Law in Coupled Quantum Cavities: Heat Flows, but Temperatures Need Not Equalize | [link](https://arxiv.org/abs/2611.41332) |
+| 2026-11-30 | complexity | 0 | Orbit topology of clusters in active matter | [link](https://arxiv.org/abs/2611.41234) |
+| 2026-11-30 | complexity | 0 | Bootstrapping mixed correlators in the 3d $\mathrm{O}(N)$ normal boundary universality class | [link](https://arxiv.org/abs/2611.41217) |
+| 2026-11-30 | complexity | 0 | Peak of fidelity susceptibility is controlled by stiffness of perturbation | [link](https://arxiv.org/abs/2611.41160) |
+| 2026-11-30 | complexity | 0 | Thermodynamics and finite temperature spectral form factor of the $β$ ensemble | [link](https://arxiv.org/abs/2611.41025) |
+| 2026-11-30 | complexity | 0 | Full Eigenstate Thermalization in all-to-all Majorana Models | [link](https://arxiv.org/abs/2611.40470) |
+| 2026-11-30 | network | 0 | Duplication-divergence inspired model for growing scientific collaboration networks | [link](https://arxiv.org/abs/2611.41808) |
+| 2026-11-30 | network | 0 | Inferring Private Network Structure from Public Opinions in Two Layer Opinion Dynamics | [link](https://arxiv.org/abs/2611.40460) |
+| 2026-11-30 | info_theory | 0 | When Should Self-Training Be Reversed? Geometry, Entropy, and Sampler Compensation in Generative Models | [link](https://arxiv.org/abs/2611.41683) |
+| 2026-11-30 | info_theory | 0 | Meaning-Dependent Judge Sensitivity Changes the Minimax Rate of Semantic Entropy | [link](https://arxiv.org/abs/2611.41161) |
+| 2026-11-30 | info_theory | 0 | Absolute monotonicity of Topsøe's entropy ratio | [link](https://arxiv.org/abs/2611.40367) |
+| 2026-11-29 | complexity | 0 | The central role of scientific goals in modeling complex multiscale systems in nature | [link](https://arxiv.org/abs/2611.40120) |
+| 2026-11-29 | complexity | 0 | Thermophysical Properties of Liquid Tritium: A Path Integral Monte Carlo Study | [link](https://arxiv.org/abs/2611.40006) |
+| 2026-11-29 | complexity | 0 | A closed-form nested-sum formula for fixed-size matchings on square tori | [link](https://arxiv.org/abs/2611.39910) |
+| 2026-11-29 | network | 0 | Structural pressure networks and the collective resolution of high-pressing sequences in football | [link](https://arxiv.org/abs/2611.39934) |
+| 2026-11-29 | network | 0 | Reverse-graph Stationary Probability Dependent Random Walks on Directed Graphs | [link](https://arxiv.org/abs/2611.39640) |
+| 2026-11-28 | bio_inspired | 0 | Speed--response trade-off in non-genetic adaptation of a continuous phenotype | [link](https://arxiv.org/abs/2611.38862) |
+| 2026-11-27 | info_theory | 0 | Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness | [link](https://arxiv.org/abs/2611.38320) |
+| 2026-11-26 | info_theory | 0 | Frostman random variables, entropy inequalities, and applications | [link](https://arxiv.org/abs/2611.38057) |
+| 2026-11-17 | bio_inspired | 0 | Green ACO: An Energy-Aware Ant Colony Optimization Framework for MAX-SAT | [link](https://arxiv.org/abs/2611.28109) |
