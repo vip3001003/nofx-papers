@@ -4030,3 +4030,36 @@
 | 2026-11-27 | info_theory | 0 | Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness | [link](https://arxiv.org/abs/2611.38320) |
 | 2026-11-26 | info_theory | 0 | Frostman random variables, entropy inequalities, and applications | [link](https://arxiv.org/abs/2611.38057) |
 | 2026-11-17 | bio_inspired | 0 | Green ACO: An Energy-Aware Ant Colony Optimization Framework for MAX-SAT | [link](https://arxiv.org/abs/2611.28109) |
+| 2026-12-01 | crypto | 4 | Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test | [link](https://arxiv.org/abs/2612.02319) |
+| 2026-12-01 | risk | 3 | Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning? | [link](https://arxiv.org/abs/2612.02021) |
+| 2026-12-01 | network | 3 | Reconstructing firm-level production networks through cross-country transfer learning | [link](https://arxiv.org/abs/2612.01820) |
+| 2026-12-01 | complexity | 2 | Hydrodynamic diffusive correlations in the integrable Non-Linear Schrödinger equation | [link](https://arxiv.org/abs/2612.02278) |
+| 2026-12-01 | complexity | 2 | Rupture Times of Fluctuating Thin Liquid Films: A Stochastic Stuart-Landau Approach | [link](https://arxiv.org/abs/2612.02122) |
+| 2026-12-01 | complexity | 2 | Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models | [link](https://arxiv.org/abs/2612.02062) |
+| 2026-11-30 | complexity | 2 | Phase transitions of centrally grafted copolymers and formation of aggregates by the segments | [link](https://arxiv.org/abs/2612.00533) |
+| 2026-11-30 | complexity | 2 | Screening mass of the critical $3d$ Ising model from thermal bootstrap | [link](https://arxiv.org/abs/2612.00158) |
+| 2026-12-01 | complexity | 1 | Noise Effects of CD-1 Training near the Mode-Learning Transition in Restricted Boltzmann Machines | [link](https://arxiv.org/abs/2612.01711) |
+| 2026-12-01 | bio_inspired | 1 | Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search | [link](https://arxiv.org/abs/2612.02426) |
+| 2026-12-01 | bio_inspired | 1 | Invariant Coordinate Subspaces and Reachability Obstructions in Multiobjective Swarm Optimization | [link](https://arxiv.org/abs/2612.01385) |
+| 2026-11-30 | complexity | 1 | Charged Colloidal Crystals as a Third Soft-Matter Brazovskii Platform | [link](https://arxiv.org/abs/2612.00441) |
+| 2026-11-30 | complexity | 1 | The Cascade Remembers: Measuring the Coherence of Turbulence | [link](https://arxiv.org/abs/2612.00192) |
+| 2026-11-30 | complexity | 1 | Hydrodynamics of measurement records | [link](https://arxiv.org/abs/2612.00186) |
+| 2026-11-30 | complexity | 1 | Irreversibility of Learning: Monotonicity Theorems for Universal Quantities under Measurement-Induced RG flow | [link](https://arxiv.org/abs/2612.00162) |
+| 2026-12-01 | complexity | 0 | Differential Transcendence and Non-Holonomicity of the Three-Dimensional Ising Model | [link](https://arxiv.org/abs/2612.02396) |
+| 2026-12-01 | complexity | 0 | Sampling the melting point with nested sampling: insights into the transition and finite-size effects | [link](https://arxiv.org/abs/2612.02244) |
+| 2026-12-01 | complexity | 0 | Multicanonical Monte Carlo ensemble growth of atomistic peptide chains | [link](https://arxiv.org/abs/2612.02188) |
+| 2026-12-01 | complexity | 0 | An approach to characterise dynamics and extract space and time coherence without object tracking or identification, the example of flocking: m2DDM | [link](https://arxiv.org/abs/2612.02085) |
+| 2026-12-01 | complexity | 0 | Extending Differential Dynamic Microscopy (DDM) to the continuum | [link](https://arxiv.org/abs/2612.02045) |
+| 2026-12-01 | complexity | 0 | Positivity bounds and a certified crossover test for the spectral dimension from sampled random walks | [link](https://arxiv.org/abs/2612.02009) |
+| 2026-12-01 | complexity | 0 | Resource competition and environmental filtering in microbial communities are shaped by the geometry of growth responses | [link](https://arxiv.org/abs/2612.01748) |
+| 2026-12-01 | complexity | 0 | Logarithmic ageing in a constrained asymmetric exclusion process | [link](https://arxiv.org/abs/2612.01692) |
+| 2026-12-01 | complexity | 0 | Uncorrelated Yet Dependent: Higher-Order Correlations Between Global Times in a Brownian Bridge | [link](https://arxiv.org/abs/2612.01071) |
+| 2026-12-01 | complexity | 0 | Mapping of Binary Cellular Automata to Synchronous Update Dynamics of Ising Models with Nonlinear Feedback | [link](https://arxiv.org/abs/2612.00966) |
+| 2026-12-01 | complexity | 0 | A positive metric for two-dimensional boundaries and defects | [link](https://arxiv.org/abs/2612.00938) |
+| 2026-12-01 | complexity | 0 | Network embedding inconsistency isolates structural information beyond density, degrees, and modules | [link](https://arxiv.org/abs/2612.00875) |
+| 2026-12-01 | info_theory | 0 | Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments | [link](https://arxiv.org/abs/2612.01165) |
+| 2026-12-01 | bio_inspired | 0 | Complexity as an evolutionary response to parasites | [link](https://arxiv.org/abs/2612.01587) |
+| 2026-11-30 | complexity | 0 | On the Structure of Translation-Invariant, Linear Constraint Models in Two Dimensions | [link](https://arxiv.org/abs/2612.00406) |
+| 2026-11-30 | complexity | 0 | Relating Work Definitions in Quantum Thermodynamics | [link](https://arxiv.org/abs/2612.00287) |
+| 2026-11-30 | complexity | 0 | Depth-3 volume-law entanglement in many-body dynamics on graphs | [link](https://arxiv.org/abs/2612.00128) |
+| 2026-11-30 | complexity | 0 | What's in a contact? Limited contact time reshapes epidemics on networks | [link](https://arxiv.org/abs/2612.00120) |
