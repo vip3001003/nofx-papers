@@ -4063,3 +4063,49 @@
 | 2026-11-30 | complexity | 0 | Relating Work Definitions in Quantum Thermodynamics | [link](https://arxiv.org/abs/2612.00287) |
 | 2026-11-30 | complexity | 0 | Depth-3 volume-law entanglement in many-body dynamics on graphs | [link](https://arxiv.org/abs/2612.00128) |
 | 2026-11-30 | complexity | 0 | What's in a contact? Limited contact time reshapes epidemics on networks | [link](https://arxiv.org/abs/2612.00120) |
+| 2026-12-02 | risk | 3 | Reinforcement Learning of Active Weights for Portfolio Optimization | [link](https://arxiv.org/abs/2612.04137) |
+| 2026-11-25 | bio_inspired | 3 | Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance | [link](https://arxiv.org/abs/2612.02484) |
+| 2026-12-02 | crypto | 2 | From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin | [link](https://arxiv.org/abs/2612.03609) |
+| 2026-12-02 | complexity | 2 | Thermal Machian Mobility in Fracton-Dipole Matter | [link](https://arxiv.org/abs/2612.04203) |
+| 2026-12-02 | complexity | 2 | Lattice-Assisted Ordering of Headless Heisenberg Spins into a BKT-like State on a Triangular Lattice | [link](https://arxiv.org/abs/2612.03731) |
+| 2026-12-02 | complexity | 2 | SymDCT: Symbolic diffusion-tensor computation from atomic-scale jump kinetics in anisotropic crystals | [link](https://arxiv.org/abs/2612.03347) |
+| 2026-12-02 | complexity | 2 | Hunter-induced criticality in the model of pushy birds | [link](https://arxiv.org/abs/2612.03010) |
+| 2026-12-02 | complexity | 2 | Sinc Euclidean random matrices and superradiant multiplets in dense atomic clouds | [link](https://arxiv.org/abs/2612.02936) |
+| 2026-12-01 | bio_inspired | 2 | Self-tuning Evolutionary Search in Quantum Circuits for Classification and Continuous Control | [link](https://arxiv.org/abs/2612.02645) |
+| 2026-12-03 | info_theory | 1 | The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding | [link](https://arxiv.org/abs/2612.04869) |
+| 2026-12-03 | bio_inspired | 1 | On the rarity of technological life under major evolutionary transitions | [link](https://arxiv.org/abs/2612.04955) |
+| 2026-12-02 | complexity | 1 | Self-diffusion in CO$_2$ as a quality criterion for molecular dynamics trajectories | [link](https://arxiv.org/abs/2612.04620) |
+| 2026-12-02 | complexity | 1 | Heterogeneities in Cell Size Enhance the Reach of Mechanochemical Signals in Epithelial Tissues | [link](https://arxiv.org/abs/2612.04339) |
+| 2026-12-02 | complexity | 1 | Complementary Roles of Probability Currents and Irreversibility in Lévy Active Matter | [link](https://arxiv.org/abs/2612.03756) |
+| 2026-12-02 | complexity | 1 | On Thermodynamics and Kinetics of Antisystems | [link](https://arxiv.org/abs/2612.03275) |
+| 2026-12-01 | complexity | 1 | Frozen modes and instance-dependent lower bounds for Hamiltonian learning from Gibbs states | [link](https://arxiv.org/abs/2612.02620) |
+| 2026-11-22 | bio_inspired | 1 | EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents | [link](https://arxiv.org/abs/2612.02477) |
+| 2026-12-03 | complexity | 0 | Superionic lithium-ion transport in the argyrodite Li6PS5Cl resembles a supercooled fluid | [link](https://arxiv.org/abs/2612.04931) |
+| 2026-12-03 | complexity | 0 | Defect Partition Functions in Rotating Thermal Ensembles: Large Spin and the Surface Euler Anomaly | [link](https://arxiv.org/abs/2612.04888) |
+| 2026-12-03 | complexity | 0 | Quarantine Games on Networks: Beyond Epidemic Establishment | [link](https://arxiv.org/abs/2612.04872) |
+| 2026-12-02 | complexity | 0 | Efficient transduction of information into stored free energy | [link](https://arxiv.org/abs/2612.04599) |
+| 2026-12-02 | complexity | 0 | Large scale variational preparation of MPS with optimal depth scaling in correlation length | [link](https://arxiv.org/abs/2612.04521) |
+| 2026-12-02 | complexity | 0 | Entanglement asymmetry from replica wormholes | [link](https://arxiv.org/abs/2612.04492) |
+| 2026-12-02 | complexity | 0 | Thermodynamic uncertainty relations for a chiral three-terminal quantum machine | [link](https://arxiv.org/abs/2612.04346) |
+| 2026-12-02 | complexity | 0 | Efficient ground-state search of fully connected spin glasses with memcomputing | [link](https://arxiv.org/abs/2612.04236) |
+| 2026-12-02 | complexity | 0 | A transient-network theory of active soft matter with two remodelling channels | [link](https://arxiv.org/abs/2612.04131) |
+| 2026-12-02 | complexity | 0 | Spectral duality structures: skeletons, axioms and the category of skeletons | [link](https://arxiv.org/abs/2612.04119) |
+| 2026-12-02 | complexity | 0 | Universality classes for the displacement statistics of a coupled passive particle from occupation-time limit theorems | [link](https://arxiv.org/abs/2612.04117) |
+| 2026-12-02 | complexity | 0 | Dislocations as Sources of Dissipation in Lattice-Biased Stochastic Systems | [link](https://arxiv.org/abs/2612.03589) |
+| 2026-12-02 | complexity | 0 | Boundary correlation functions of the five-vertex model | [link](https://arxiv.org/abs/2612.03577) |
+| 2026-12-02 | complexity | 0 | Spectral-Current Bounds on Dissipation in Stochastic Oscillations | [link](https://arxiv.org/abs/2612.03519) |
+| 2026-12-02 | complexity | 0 | Cumulative Monte Carlo estimators for Robin boundary conditions | [link](https://arxiv.org/abs/2612.03480) |
+| 2026-12-02 | complexity | 0 | Bare Oscillator Cutoffs, Clustering and Thermodynamic Limits in the Holstein Model | [link](https://arxiv.org/abs/2612.03342) |
+| 2026-12-02 | complexity | 0 | Bacterial colonies with deformable cells: Order, defects, and persistent homology | [link](https://arxiv.org/abs/2612.03157) |
+| 2026-12-02 | complexity | 0 | Hyperuniformity Disrupts Collective Softness and Delays Yielding in Disordered Solids | [link](https://arxiv.org/abs/2612.03127) |
+| 2026-12-02 | complexity | 0 | Intermittent Target Search on DNA with Broad Sliding-Time Distributions | [link](https://arxiv.org/abs/2612.03103) |
+| 2026-12-02 | complexity | 0 | Delay kinetics of the Ehrenfest urn with first-in-first-out memory | [link](https://arxiv.org/abs/2612.02963) |
+| 2026-12-02 | network | 0 | Lossy compression of network flows retains essential community structure | [link](https://arxiv.org/abs/2612.04634) |
+| 2026-12-02 | network | 0 | Nighttime light coactivation networks map coordinated urban growth worldwide | [link](https://arxiv.org/abs/2612.03318) |
+| 2026-12-02 | info_theory | 0 | LeanInfoTheory: A Lean 4 Library for Information Theory | [link](https://arxiv.org/abs/2612.03923) |
+| 2026-12-02 | info_theory | 0 | Which Classical Entropy Inequalities Hold for Quantum States? A Five-Party Counterexample and the Pure Gaussian Cone | [link](https://arxiv.org/abs/2612.03820) |
+| 2026-12-02 | info_theory | 0 | Common-Refinement Theory for Quotient Compressions of Binary Ideal Sequences | [link](https://arxiv.org/abs/2612.03150) |
+| 2026-12-02 | bio_inspired | 0 | Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction | [link](https://arxiv.org/abs/2612.04304) |
+| 2026-12-02 | bio_inspired | 0 | Toward scalable and coherent statistical inference of evolutionary history with indels | [link](https://arxiv.org/abs/2612.04215) |
+| 2026-12-02 | bio_inspired | 0 | Tiny Spiking Network for Adaptive sEMG Gesture Recognition | [link](https://arxiv.org/abs/2612.03573) |
+| 2026-12-02 | bio_inspired | 0 | An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | [link](https://arxiv.org/abs/2612.03245) |
