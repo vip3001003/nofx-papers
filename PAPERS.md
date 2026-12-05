@@ -4109,3 +4109,29 @@
 | 2026-12-02 | bio_inspired | 0 | Toward scalable and coherent statistical inference of evolutionary history with indels | [link](https://arxiv.org/abs/2612.04215) |
 | 2026-12-02 | bio_inspired | 0 | Tiny Spiking Network for Adaptive sEMG Gesture Recognition | [link](https://arxiv.org/abs/2612.03573) |
 | 2026-12-02 | bio_inspired | 0 | An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks | [link](https://arxiv.org/abs/2612.03245) |
+| 2026-12-03 | crypto | 7 | The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets | [link](https://arxiv.org/abs/2612.05866) |
+| 2026-12-03 | complexity | 4 | Field-theoretic Description of Emergent Criticality around Quantum Spinodal Points | [link](https://arxiv.org/abs/2612.05849) |
+| 2026-12-03 | complexity | 3 | The impact of the $SO(5)/SO(2)$ Stiefel sigma model on Zhang's unified model | [link](https://arxiv.org/abs/2612.06051) |
+| 2026-12-03 | complexity | 3 | Thermal phases distinguished by information composition | [link](https://arxiv.org/abs/2612.05798) |
+| 2026-12-03 | complexity | 3 | Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism | [link](https://arxiv.org/abs/2612.05713) |
+| 2026-12-03 | complexity | 2 | A dynamical systems theory of reward-modulated learning in linear recurrent networks | [link](https://arxiv.org/abs/2612.06281) |
+| 2026-12-03 | complexity | 2 | Observation of Conditional Hydrodynamic Brownian Motion | [link](https://arxiv.org/abs/2612.06118) |
+| 2026-12-03 | complexity | 2 | Berezinskii-Kosterlitz-Thouless transition in a noninteracting Bose gas | [link](https://arxiv.org/abs/2612.05481) |
+| 2026-12-03 | complexity | 2 | Frequency-selective spreading and breaking of a confined Ising string | [link](https://arxiv.org/abs/2612.05375) |
+| 2026-12-03 | complexity | 2 | Quantum Magic in the Thermodynamic Limit: Analytical Theory and Critical Singularities in Two Dimensions | [link](https://arxiv.org/abs/2612.05339) |
+| 2026-12-03 | complexity | 2 | Reorganization of the Subleading Spectrum of Collective Fluctuations across Thermal Phase Transitions | [link](https://arxiv.org/abs/2612.05072) |
+| 2026-12-03 | network | 2 | Improving early warning in network dynamics by adding designed dynamical noise | [link](https://arxiv.org/abs/2612.05058) |
+| 2026-12-03 | complexity | 1 | Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet | [link](https://arxiv.org/abs/2612.05974) |
+| 2026-12-03 | complexity | 1 | Dipole Constraints on Dynamical Locality in Stark Fermion Chains | [link](https://arxiv.org/abs/2612.05813) |
+| 2026-12-03 | complexity | 1 | The Role of Confinement and Persistence on the Fluidization of Active Amorphous Solids | [link](https://arxiv.org/abs/2612.05723) |
+| 2026-12-03 | complexity | 0 | Constrained rethermalization: analytical results for the XX-model | [link](https://arxiv.org/abs/2612.06037) |
+| 2026-12-03 | complexity | 0 | Competing Chirality and Alignment Generate Active Turbulence | [link](https://arxiv.org/abs/2612.06001) |
+| 2026-12-03 | complexity | 0 | Edge Fluctuations in Quantum Spin Chains | [link](https://arxiv.org/abs/2612.05902) |
+| 2026-12-03 | complexity | 0 | Collective motion of active algal rotors yields spin and drift particles | [link](https://arxiv.org/abs/2612.05105) |
+| 2026-12-03 | complexity | 0 | Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning | [link](https://arxiv.org/abs/2612.05007) |
+| 2026-12-03 | complexity | 0 | Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors | [link](https://arxiv.org/abs/2612.04961) |
+| 2026-12-03 | network | 0 | Unified Open-Source Framework for Macroscopic Traffic Flow Modelling on Highway Networks | [link](https://arxiv.org/abs/2612.05510) |
+| 2026-12-03 | info_theory | 0 | Quantum entropies violate classical entropy inequalities without entanglement | [link](https://arxiv.org/abs/2612.06097) |
+| 2026-12-03 | info_theory | 0 | On the Optimality of Neural Compression for Structured Stationary Sources | [link](https://arxiv.org/abs/2612.05961) |
+| 2026-12-03 | bio_inspired | 0 | Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks | [link](https://arxiv.org/abs/2612.05493) |
+| 2026-12-02 | complexity | 0 | Flavor-incoherent Luttinger liquids from emergent paraparticles | [link](https://arxiv.org/abs/2612.04345) |
