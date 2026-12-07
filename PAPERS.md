@@ -4135,3 +4135,37 @@
 | 2026-12-03 | info_theory | 0 | On the Optimality of Neural Compression for Structured Stationary Sources | [link](https://arxiv.org/abs/2612.05961) |
 | 2026-12-03 | bio_inspired | 0 | Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks | [link](https://arxiv.org/abs/2612.05493) |
 | 2026-12-02 | complexity | 0 | Flavor-incoherent Luttinger liquids from emergent paraparticles | [link](https://arxiv.org/abs/2612.04345) |
+| 2026-12-03 | complexity | 4 | Competing Glauber and KLS Dynamics in a Driven Antiferromagnetic Ising Model | [link](https://arxiv.org/abs/2612.06644) |
+| 2026-12-04 | complexity | 3 | Non-Hermitian phase transition and critical phenomena in the $\mathbb{Z}_N$ chain | [link](https://arxiv.org/abs/2612.07636) |
+| 2026-12-04 | complexity | 3 | Structural Differences Between Deterministic and Stochastic Sandpile Models: A Network Perspective | [link](https://arxiv.org/abs/2612.07322) |
+| 2026-12-04 | complexity | 3 | Triangular lattice critical points from categorical data | [link](https://arxiv.org/abs/2612.07099) |
+| 2026-12-04 | complexity | 3 | A full large-deviation principle for entropy production of diffusion processes on $\mathbb R^d$ | [link](https://arxiv.org/abs/2612.06970) |
+| 2026-12-04 | complexity | 3 | The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads | [link](https://arxiv.org/abs/2612.06810) |
+| 2026-12-04 | crypto | 2 | Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model | [link](https://arxiv.org/abs/2612.07739) |
+| 2026-12-04 | complexity | 2 | Higher-order harmonics and apparent long-range order in a generalized two-dimensional XY model | [link](https://arxiv.org/abs/2612.07572) |
+| 2026-12-04 | complexity | 2 | On the utility of inequality measures of spin histories: universal features and more | [link](https://arxiv.org/abs/2612.07163) |
+| 2026-12-04 | complexity | 1 | Heat and work in cavity optomechanics | [link](https://arxiv.org/abs/2612.07809) |
+| 2026-12-04 | complexity | 1 | The adaptive map revisited: basin statistics and evolutionary predictability | [link](https://arxiv.org/abs/2612.07588) |
+| 2026-12-04 | complexity | 1 | Wrinkling Criticality in Disordered Membranes from Schwinger-Dyson Equations | [link](https://arxiv.org/abs/2612.07438) |
+| 2026-12-04 | complexity | 1 | Complex cubic model at order $1/N^3$ | [link](https://arxiv.org/abs/2612.07420) |
+| 2026-12-04 | complexity | 1 | Mutual Linearity and Multilinearity of Cycle Fluxes in Nonequilibrium Networks | [link](https://arxiv.org/abs/2612.06952) |
+| 2026-12-04 | complexity | 0 | Integrable Landau--Zener Hamiltonians of Majorana fermions | [link](https://arxiv.org/abs/2612.07973) |
+| 2026-12-04 | complexity | 0 | Thermodynamic uncertainty relations for heat currents in coherent conductors | [link](https://arxiv.org/abs/2612.07836) |
+| 2026-12-04 | complexity | 0 | Tokenization Renormalization Group | [link](https://arxiv.org/abs/2612.07659) |
+| 2026-12-04 | complexity | 0 | Turbulent condensation at a finite wavenumber | [link](https://arxiv.org/abs/2612.07637) |
+| 2026-12-04 | complexity | 0 | Rate, class, and the missing conserved quantity in language models | [link](https://arxiv.org/abs/2612.07486) |
+| 2026-12-04 | complexity | 0 | Crystalline eigenstates of a quantum piecewise-linear map on the torus | [link](https://arxiv.org/abs/2612.07485) |
+| 2026-12-04 | complexity | 0 | Gradient expansion of the kinetic energy functional on the torus | [link](https://arxiv.org/abs/2612.07447) |
+| 2026-12-04 | complexity | 0 | Long-term memory-induced correlations between successive occurrences of rare events in Gaussian processes | [link](https://arxiv.org/abs/2612.07239) |
+| 2026-12-04 | complexity | 0 | Finite-time thermodynamics of an autonomous Maxwell refrigerator with sequential thermal contacts | [link](https://arxiv.org/abs/2612.07161) |
+| 2026-12-04 | complexity | 0 | Elliptic Integrable Models from Fusion Categories | [link](https://arxiv.org/abs/2612.07029) |
+| 2026-12-04 | complexity | 0 | Natural in form, artificial in meaning: AI writing at book scale | [link](https://arxiv.org/abs/2612.06971) |
+| 2026-12-04 | complexity | 0 | Robust Hyperuniform Scaling and Extensive Ground-State Degeneracy in Classical Dimer Models on Topologically Disordered Triangular Networks | [link](https://arxiv.org/abs/2612.06833) |
+| 2026-12-04 | complexity | 0 | Covariance Matrices in Long-Range Harmonic Lattices: An Inverse-Closedness Approach | [link](https://arxiv.org/abs/2612.06813) |
+| 2026-12-04 | info_theory | 0 | Minimax Estimation of Semantic Entropy Under Additive Answer-Level Judge Propensities | [link](https://arxiv.org/abs/2612.07448) |
+| 2026-12-04 | bio_inspired | 0 | A landscape-level pangenomic framework reveals both adaptation and vulnerability in a secretive bird | [link](https://arxiv.org/abs/2612.07688) |
+| 2026-12-04 | bio_inspired | 0 | Evolutionary In-Context Learning for Classification with Large Language Models | [link](https://arxiv.org/abs/2612.07400) |
+| 2026-12-03 | complexity | 0 | Conducting electrodes in neural classical density functional theory | [link](https://arxiv.org/abs/2612.06648) |
+| 2026-12-03 | complexity | 0 | Path memory enhances diffusivity of wave-dressed active particles | [link](https://arxiv.org/abs/2612.06635) |
+| 2026-12-03 | complexity | 0 | The most probable model has the lowest entropy | [link](https://arxiv.org/abs/2612.06510) |
+| 2026-12-03 | complexity | 0 | Learning the real-space renormalisation group via the flow-improved Jarzynski equality | [link](https://arxiv.org/abs/2612.06428) |
