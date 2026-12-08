@@ -4169,3 +4169,46 @@
 | 2026-12-03 | complexity | 0 | Path memory enhances diffusivity of wave-dressed active particles | [link](https://arxiv.org/abs/2612.06635) |
 | 2026-12-03 | complexity | 0 | The most probable model has the lowest entropy | [link](https://arxiv.org/abs/2612.06510) |
 | 2026-12-03 | complexity | 0 | Learning the real-space renormalisation group via the flow-improved Jarzynski equality | [link](https://arxiv.org/abs/2612.06428) |
+| 2026-12-07 | complexity | 4 | Fisher Information Geometry and Scaling of Nonequilibrium Phase Transitions in Active Matter | [link](https://arxiv.org/abs/2612.11271) |
+| 2026-12-06 | complexity | 3 | Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions | [link](https://arxiv.org/abs/2612.09455) |
+| 2026-12-05 | complexity | 3 | Invasion Percolation in Erdös-Rényi Networks | [link](https://arxiv.org/abs/2612.08958) |
+| 2026-12-07 | complexity | 2 | Locally Uniform-in-Time Control for the Effective Dynamics of Weakly Interacting Bosons in the Iterated High-Density Thermodynamic Limit | [link](https://arxiv.org/abs/2612.11427) |
+| 2026-12-07 | info_theory | 2 | Mutual Information and Outage Analysis of Correlated Non-Gaussian MIMO Channels | [link](https://arxiv.org/abs/2612.10334) |
+| 2026-12-06 | complexity | 2 | Coarse complexity hides long-lived memory in confined non-commutative random walks | [link](https://arxiv.org/abs/2612.09719) |
+| 2026-12-06 | complexity | 2 | A cascade-ratio decomposition of neuronal avalanche exponents | [link](https://arxiv.org/abs/2612.09402) |
+| 2026-12-05 | complexity | 2 | Graph and hypergraph dynamics meet at a tricritical point | [link](https://arxiv.org/abs/2612.09087) |
+| 2026-12-03 | bio_inspired | 2 | PHYBORA: A Physics-Derived Benchmark Generator for Optimization Regime Analysis | [link](https://arxiv.org/abs/2612.08162) |
+| 2026-12-07 | complexity | 1 | Universality in LLM representations | [link](https://arxiv.org/abs/2612.11262) |
+| 2026-12-07 | complexity | 1 | Finite-size capillarity and bridge stability in patterned slits with laterally shifted walls | [link](https://arxiv.org/abs/2612.10716) |
+| 2026-12-06 | complexity | 1 | Information Thermodynamics of Brownian Locking | [link](https://arxiv.org/abs/2612.10054) |
+| 2026-12-06 | complexity | 1 | Accommodation versus mediation between groups in social networks: a "sociowetting" transition | [link](https://arxiv.org/abs/2612.09640) |
+| 2026-12-06 | complexity | 1 | Non-identifiability of thermal information velocity from Fourier diffusion | [link](https://arxiv.org/abs/2612.09606) |
+| 2026-12-06 | complexity | 1 | Reorganization of eigen microstate spectral weights near phase transitions | [link](https://arxiv.org/abs/2612.09486) |
+| 2026-12-02 | bio_inspired | 1 | A Novel Approach of Set-Based Particle Swarm Optimization with Memory State | [link](https://arxiv.org/abs/2612.08159) |
+| 2026-12-07 | complexity | 0 | Friction changes the temperature partition in a liquid with nonreciprocal forces and reveals the memory of interspecies energy exchange | [link](https://arxiv.org/abs/2612.11619) |
+| 2026-12-07 | complexity | 0 | Towards unification of our understanding of scaling in plasmas: the modified Iroshnikov-Kraichnan model | [link](https://arxiv.org/abs/2612.11571) |
+| 2026-12-07 | complexity | 0 | Decay of pressure fluctuations in the hard sphere collision integral | [link](https://arxiv.org/abs/2612.11553) |
+| 2026-12-07 | complexity | 0 | Learning from the classical part of quantum echoes | [link](https://arxiv.org/abs/2612.11329) |
+| 2026-12-07 | complexity | 0 | Kovacs memory in generalized Langevin dynamics: Signatures and timescales | [link](https://arxiv.org/abs/2612.11231) |
+| 2026-12-07 | complexity | 0 | Adaptive Response, Memory, and Information in a Linear Stochastic Feedback Model | [link](https://arxiv.org/abs/2612.11208) |
+| 2026-12-07 | complexity | 0 | Statistical properties of valleys for diffusive potentials on random continuous trees with explicit results for the Branching Brownian landscapes with or without drift | [link](https://arxiv.org/abs/2612.10621) |
+| 2026-12-07 | complexity | 0 | Hydrodynamic Universality Classes in Non-Normal Kinetic Theory | [link](https://arxiv.org/abs/2612.10150) |
+| 2026-12-07 | info_theory | 0 | Nested Lattice Coding for Gaussian Rate--Distortion--Perception with Limited Common Randomness | [link](https://arxiv.org/abs/2612.11440) |
+| 2026-12-07 | info_theory | 0 | Model-Aware Rate-Distortion Benchmarks and Operating-Point Information Requirements for Task-Oriented Source Coding | [link](https://arxiv.org/abs/2612.11365) |
+| 2026-12-07 | info_theory | 0 | Entropy Inequalities and Saturations | [link](https://arxiv.org/abs/2612.11014) |
+| 2026-12-06 | complexity | 0 | Analytical Tensor RG studies for Nonlinear Sigma Model in Two Dimensions: First Steps | [link](https://arxiv.org/abs/2612.09847) |
+| 2026-12-06 | complexity | 0 | An inverse $q$-Fourier transform and the symmetric $(q,α)$-stable distribution | [link](https://arxiv.org/abs/2612.09740) |
+| 2026-12-06 | complexity | 0 | Disorder-induced long-range correlations in wet active matter | [link](https://arxiv.org/abs/2612.09648) |
+| 2026-12-06 | complexity | 0 | Low-temperature scaling of boundary entropy in the gapless XXZ chain | [link](https://arxiv.org/abs/2612.09622) |
+| 2026-12-06 | complexity | 0 | Localization transitions from closed-loop sensing of active agents | [link](https://arxiv.org/abs/2612.09612) |
+| 2026-12-06 | complexity | 0 | Polynomial and almost-linear light cones in lattice $φ^4$ systems | [link](https://arxiv.org/abs/2612.09592) |
+| 2026-12-06 | complexity | 0 | Rise and fall of complexity at thermal resolution | [link](https://arxiv.org/abs/2612.09425) |
+| 2026-12-06 | complexity | 0 | Dynamical scaling for the spacial distribution of persistent sites for conserved dynamics in one dimension | [link](https://arxiv.org/abs/2612.09380) |
+| 2026-12-06 | network | 0 | Stable Leadership and Coups in Political Networks | [link](https://arxiv.org/abs/2612.10120) |
+| 2026-12-06 | info_theory | 0 | Transformer-Based Joint Entropy Modeling for Progressive Lossless Triangle-Mesh Compression | [link](https://arxiv.org/abs/2612.09555) |
+| 2026-12-06 | bio_inspired | 0 | Evolutionary Neuro-Fluid Morphogenesis: A Differentiable Agent-Based Framework for Open-Ended Behavioral Adaptation in Mass-Conserving Cellular Automata | [link](https://arxiv.org/abs/2612.09488) |
+| 2026-12-05 | complexity | 0 | Entropic and thermoelastic reorganization across strain-driven chirality inversion in skyrmion textures | [link](https://arxiv.org/abs/2612.08969) |
+| 2026-12-05 | info_theory | 0 | Quantitative stability for Tao's entropy power inequality in ${\mathbb Z}^d$ | [link](https://arxiv.org/abs/2612.09028) |
+| 2026-12-05 | bio_inspired | 0 | Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories | [link](https://arxiv.org/abs/2612.09154) |
+| 2026-12-02 | bio_inspired | 0 | An Algorithm of Set-Based Differential Evolution for Discrete Optimization Problem | [link](https://arxiv.org/abs/2612.08158) |
+| 2026-11-30 | network | 0 | Shared Reusable Protection in Household Networks: Exact Epidemic Persistence Exponents | [link](https://arxiv.org/abs/2612.00447) |
