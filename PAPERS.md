@@ -4212,3 +4212,39 @@
 | 2026-12-05 | bio_inspired | 0 | Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories | [link](https://arxiv.org/abs/2612.09154) |
 | 2026-12-02 | bio_inspired | 0 | An Algorithm of Set-Based Differential Evolution for Discrete Optimization Problem | [link](https://arxiv.org/abs/2612.08158) |
 | 2026-11-30 | network | 0 | Shared Reusable Protection in Household Networks: Exact Epidemic Persistence Exponents | [link](https://arxiv.org/abs/2612.00447) |
+| 2026-12-08 | risk | 4 | Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance | [link](https://arxiv.org/abs/2612.12578) |
+| 2026-12-08 | bio_inspired | 4 | Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer | [link](https://arxiv.org/abs/2612.13169) |
+| 2026-12-07 | complexity | 4 | Flocking and non-reciprocity from the semiclassical limit of monitored quantum systems | [link](https://arxiv.org/abs/2612.11919) |
+| 2026-12-08 | complexity | 3 | KPZ scaling of the dynamic structure factor of a non-integrable one-dimensional Bose gas | [link](https://arxiv.org/abs/2612.12965) |
+| 2026-12-07 | complexity | 3 | Entanglement evolution from bosonic crosscap states | [link](https://arxiv.org/abs/2612.11975) |
+| 2026-12-08 | complexity | 2 | Belief Propagation for Tensor Networks: A Free Energy Perspective | [link](https://arxiv.org/abs/2612.13693) |
+| 2026-12-08 | complexity | 2 | Percolation and contact correlations in fractal polymer networks | [link](https://arxiv.org/abs/2612.13591) |
+| 2026-12-08 | complexity | 2 | Exploring the anomalous Tolman-Ehrenfest law in 1+1 dimensional spin system | [link](https://arxiv.org/abs/2612.13507) |
+| 2026-12-08 | complexity | 2 | Inhomogeneous XXZ spin-$\frac{1}{2}$ chain with the spontaneously broken ${\cal Z}_5$ symmetry | [link](https://arxiv.org/abs/2612.13476) |
+| 2026-12-08 | complexity | 2 | Quasi-long-range order in a solvable two-species annihilation process with steady particle inflow | [link](https://arxiv.org/abs/2612.13045) |
+| 2026-12-08 | info_theory | 2 | Universality of Support Transitions and Counting Laws for Sibson Mutual Information over the Peak-Constrained Scalar Gaussian Channel | [link](https://arxiv.org/abs/2612.13487) |
+| 2026-12-08 | bio_inspired | 2 | From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks | [link](https://arxiv.org/abs/2612.13175) |
+| 2026-12-07 | complexity | 2 | Closed-form quantification of nonequilibrium in linear Langevin systems | [link](https://arxiv.org/abs/2612.12076) |
+| 2026-12-07 | complexity | 2 | Phase transitions in depth of deductive reasoning: The Sudoku problem on random graphs | [link](https://arxiv.org/abs/2612.12049) |
+| 2026-12-07 | complexity | 2 | Minimum Dissipation under Bounded Temperature Control | [link](https://arxiv.org/abs/2612.12041) |
+| 2026-12-07 | complexity | 2 | Thermal Relaxation, Glassy Dynamics, and Collision Connectivity in Hard Sphere Systems | [link](https://arxiv.org/abs/2612.12025) |
+| 2026-12-08 | complexity | 1 | Full conformal field theory of two-dimensional critical loop models | [link](https://arxiv.org/abs/2612.13145) |
+| 2026-12-08 | complexity | 1 | Intermittent bursts of ions in atom probe tomography | [link](https://arxiv.org/abs/2612.13001) |
+| 2026-12-08 | complexity | 1 | Entangled by Geometry: From Random Quantum Circuits to Random Tensor Networks | [link](https://arxiv.org/abs/2612.12874) |
+| 2026-12-07 | complexity | 1 | Critical States with Chiral Entanglement Spectra from Local Constraints | [link](https://arxiv.org/abs/2612.11998) |
+| 2026-12-07 | complexity | 1 | Linear interpolation of many-body quantum states needs a long-range quantum channel | [link](https://arxiv.org/abs/2612.11887) |
+| 2026-12-08 | complexity | 0 | Wall-bounded flows as first-passage problems: the mean velocity as the residence time of momentum | [link](https://arxiv.org/abs/2612.13535) |
+| 2026-12-08 | complexity | 0 | The mitochondria paradox: where Boltzmann and Clausius temperatures separate | [link](https://arxiv.org/abs/2612.13454) |
+| 2026-12-08 | complexity | 0 | The canonical statistics of non-interacting bosons | [link](https://arxiv.org/abs/2612.13343) |
+| 2026-12-08 | complexity | 0 | Quantum Schrödinger Bridges for Bosons | [link](https://arxiv.org/abs/2612.13316) |
+| 2026-12-08 | complexity | 0 | A Nonperturbative Renormalization Group approach to crystalline membranes under stress | [link](https://arxiv.org/abs/2612.13238) |
+| 2026-12-08 | complexity | 0 | Beyond Additivity: Mean-Field Kinetic Theory of Multi-body Interactions in Active Matter | [link](https://arxiv.org/abs/2612.13029) |
+| 2026-12-08 | complexity | 0 | Chemical short-range order acting on dissociated dislocations: strengthening, glide-plane softening and partial spacing | [link](https://arxiv.org/abs/2612.12918) |
+| 2026-12-08 | complexity | 0 | Effects of Nonmagnetic Holes on Skyrmionic Bubbles in a Heisenberg Model with Dipole-dipole Interactions | [link](https://arxiv.org/abs/2612.12566) |
+| 2026-12-08 | network | 0 | From Capacity Frontiers to Operating Rates in Complex Networks | [link](https://arxiv.org/abs/2612.12508) |
+| 2026-12-08 | info_theory | 0 | The Approximation Complexity of Minimum-Entropy and Concave-Cost Couplings | [link](https://arxiv.org/abs/2612.12535) |
+| 2026-12-07 | complexity | 0 | System independence and non-product models in maximum-entropy inference | [link](https://arxiv.org/abs/2612.12117) |
+| 2026-12-07 | complexity | 0 | Thermodynamic inference with instruments subject to dead times | [link](https://arxiv.org/abs/2612.12007) |
+| 2026-12-07 | complexity | 0 | 3d CFT Bootstrap with Parity Violation | [link](https://arxiv.org/abs/2612.11890) |
+| 2026-12-07 | complexity | 0 | Thermal drag from emergent gauge fields in topological Mott insulators | [link](https://arxiv.org/abs/2612.11882) |
+| 2026-12-07 | info_theory | 0 | Ultra-Low-Rate Semantic Text Compression with Anchored Language Models | [link](https://arxiv.org/abs/2612.12197) |
