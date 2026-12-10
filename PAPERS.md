@@ -4248,3 +4248,33 @@
 | 2026-12-07 | complexity | 0 | 3d CFT Bootstrap with Parity Violation | [link](https://arxiv.org/abs/2612.11890) |
 | 2026-12-07 | complexity | 0 | Thermal drag from emergent gauge fields in topological Mott insulators | [link](https://arxiv.org/abs/2612.11882) |
 | 2026-12-07 | info_theory | 0 | Ultra-Low-Rate Semantic Text Compression with Anchored Language Models | [link](https://arxiv.org/abs/2612.12197) |
+| 2026-12-09 | bio_inspired | 4 | Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes | [link](https://arxiv.org/abs/2612.14435) |
+| 2026-12-09 | complexity | 3 | Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions | [link](https://arxiv.org/abs/2612.14696) |
+| 2026-12-09 | complexity | 2 | An Intrinsically Active Ordered Phase on a Tree | [link](https://arxiv.org/abs/2612.15477) |
+| 2026-12-09 | complexity | 2 | A universal cluster variation solver in the Hadamard basis: controlled accuracy for the Ising model in two and three dimensions | [link](https://arxiv.org/abs/2612.15298) |
+| 2026-12-09 | bio_inspired | 2 | Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization | [link](https://arxiv.org/abs/2612.15448) |
+| 2026-12-08 | complexity | 2 | Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators | [link](https://arxiv.org/abs/2612.13803) |
+| 2026-12-09 | complexity | 1 | Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds | [link](https://arxiv.org/abs/2612.15263) |
+| 2026-12-09 | complexity | 1 | Minimizing Entropy Production at Fixed Transport Current via Force Geometry | [link](https://arxiv.org/abs/2612.15089) |
+| 2026-12-09 | complexity | 1 | Stress feedback and population transfer in an overdamped model of discontinuous shear thickening | [link](https://arxiv.org/abs/2612.14871) |
+| 2026-12-09 | complexity | 1 | A note on conformal bootstrap for SLE and beyond | [link](https://arxiv.org/abs/2612.14801) |
+| 2026-12-09 | complexity | 1 | Significance of the time-convolutionless mode-coupling theory II -- Numerical verification based on the Percus-Yevick static structure factor for hard spheres | [link](https://arxiv.org/abs/2612.14273) |
+| 2026-12-08 | bio_inspired | 1 | CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments | [link](https://arxiv.org/abs/2612.14101) |
+| 2026-12-08 | bio_inspired | 1 | Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm | [link](https://arxiv.org/abs/2612.14083) |
+| 2026-10-03 | risk | 1 | Exploring the Performance of Lightweight LLMs for Portfolio Optimization | [link](https://arxiv.org/abs/2612.13753) |
+| 2026-12-09 | complexity | 0 | How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems | [link](https://arxiv.org/abs/2612.15480) |
+| 2026-12-09 | complexity | 0 | Exact non-Gaussian charge fluctuations of confined electrolytes | [link](https://arxiv.org/abs/2612.15154) |
+| 2026-12-09 | complexity | 0 | The stress landscape behind the reproducibility of network embeddings | [link](https://arxiv.org/abs/2612.14982) |
+| 2026-12-09 | complexity | 0 | Many-Body Ergodicity Breaking from Single-Particle Green's Function | [link](https://arxiv.org/abs/2612.14914) |
+| 2026-12-09 | complexity | 0 | Monte Carlo simulations of skyrmion formation and stability in edge-engineered $\mathrm{NiI_2}$ nanoflakes | [link](https://arxiv.org/abs/2612.14842) |
+| 2026-12-09 | complexity | 0 | Three-dimensional self-avoiding walks, restriction and conformal field theory | [link](https://arxiv.org/abs/2612.14802) |
+| 2026-12-09 | complexity | 0 | Ground state determination of quasiperiodic artificial spin ices | [link](https://arxiv.org/abs/2612.14789) |
+| 2026-12-09 | complexity | 0 | Kinematics, intermittency and irreversibility in the persistence of Lagrangian energy fluctuations | [link](https://arxiv.org/abs/2612.14566) |
+| 2026-12-09 | complexity | 0 | Sparsity and Robustness in Deterministic Small-World Networks with Generation-Dependent Branching | [link](https://arxiv.org/abs/2612.14472) |
+| 2026-12-09 | info_theory | 0 | A Group Entropy for Factorially Growing Systems via the Inverse of the Gamma Function | [link](https://arxiv.org/abs/2612.15356) |
+| 2026-12-09 | info_theory | 0 | Optimal compression for remote qubit gates | [link](https://arxiv.org/abs/2612.14552) |
+| 2026-12-09 | info_theory | 0 | Efficient Mismatch-Tolerant Coding for Model-Driven Compression | [link](https://arxiv.org/abs/2612.14170) |
+| 2026-12-09 | bio_inspired | 0 | Unlocking Pretrained Optimizers for Constrained Black-Box Optimization | [link](https://arxiv.org/abs/2612.15387) |
+| 2026-12-08 | complexity | 0 | Continuous Thermal Evolution from Reweighted Minimally Entangled Typical Thermal States | [link](https://arxiv.org/abs/2612.13861) |
+| 2026-12-08 | complexity | 0 | Eighty years of computing and billions of years of evolution: time is information | [link](https://arxiv.org/abs/2612.13830) |
+| 2026-12-08 | network | 0 | Community and hierarchy in directed networks | [link](https://arxiv.org/abs/2612.13918) |
